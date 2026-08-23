@@ -8,10 +8,10 @@ Building practical software across **full-stack web development, AI-powered appl
 
 <p>
   <a href="https://www.linkedin.com/in/kavishan-dananjaya-a2b31126b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:kavishandananjaya2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -168,8 +168,6 @@ currently_exploring:
     - Server Management
 ```
 
-My goal is to build AI systems that solve **practical, real-world problems**, rather than using AI simply as an additional feature.
-
 ---
 
 ## 🎓 Education
@@ -245,11 +243,11 @@ I'm interested in connecting with developers, engineers, researchers, and teams 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/kavishan-dananjaya-a2b31126b/">
-  <img src="https://img.shields.io/badge/LinkedIn-Kavishan_Dananjaya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="mailto:kavishandananjaya2002@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-kavishandananjaya2002-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
 </div>
