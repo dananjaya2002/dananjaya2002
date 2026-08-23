@@ -7,7 +7,7 @@
 Building practical software across **full-stack web development, AI-powered applications, and intelligent systems**.
 
 <p>
-  <a href="https://www.linkedin.com/in/kavishan-dananjaya-a2b31126b/">
+  <a href="https://www.linkedin.com/in/danidu-kavishan/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:kavishandananjaya2002@gmail.com">
@@ -242,7 +242,7 @@ I'm interested in connecting with developers, engineers, researchers, and teams 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/kavishan-dananjaya-a2b31126b/">
+<a href="https://www.linkedin.com/in/danidu-kavishan/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
