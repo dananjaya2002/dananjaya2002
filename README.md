@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="Danidu Kavishan — Software engineer, applied AI and full-stack development" width="800">
+  <img src="./assets/profile-banner.svg" alt="Danidu Kavishan — Software engineer, applied AI and full-stack development" width="800">
   <p>
     <a href="https://kavishan.sdkonline.dev/"><img src="https://img.shields.io/badge/Portfolio-0f3346?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/danidu-kavishan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
