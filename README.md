@@ -1,263 +1,53 @@
 <div align="center">
-
-# 👋 Hi, I'm Danidu Kavishan
-
-### Software Engineer • Computer Science Graduate • AI & LLM Explorer
-
-Building practical software across **full-stack web development, AI-powered applications, and intelligent systems**.
-
-<p>
-  <a href="https://www.linkedin.com/in/danidu-kavishan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:kavishandananjaya2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
+  <img src="./assets/profile-banner.svg" alt="Danidu Kavishan — Software engineer, applied AI and full-stack development" width="800">
+  <p>
+    <a href="https://kavishan.sdkonline.dev/"><img src="https://img.shields.io/badge/Portfolio-0f3346?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+    <a href="https://www.linkedin.com/in/danidu-kavishan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:kavishandananjaya2002@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  </p>
 </div>
 
----
+I’m a **First Class Honours Computer Science graduate** and software engineer based in Sri Lanka. I build developer tools, AI-powered systems and full-stack applications, from implementation and testing through deployment.
 
-## 👨‍💻 About Me
+**Currently:** building MultiVision · **Open to:** software engineering and applied AI opportunities
 
-I'm a **First Class Honours Computer Science graduate** and **Software Engineer** with professional experience designing, developing, deploying, and maintaining web applications.
+## Featured project
 
-I have contributed to software projects for the **Department of Agrarian Development, Sri Lanka**, including a departmental video-streaming platform, the **FarmerNet agricultural information system**, and an internal **Mail Management System**.
-
-Beyond traditional full-stack development, I am actively exploring and building **AI-powered applications**, particularly systems involving **locally hosted Large Language Models (LLMs)** and **Retrieval-Augmented Generation (RAG)**.
-
-```text
-💻 Full-Stack Development     → React • TypeScript • Node.js • PHP
-🗄️ Backend & Databases        → REST APIs • MySQL • Firebase
-🤖 AI Engineering             → Local LLMs • RAG • AI Applications
-🐧 Deployment                 → Docker • Linux • Server Environments
-📱 Cross-Platform Development → Flutter • React Native
-```
-
----
-
-
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,php,python,dart" alt="Programming Languages" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
-
----
-
-### 🎨 Front-End & Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,flutter" alt="Frontend and Mobile Technologies" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-</p>
-
----
-
-### ⚙️ Back-End Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,php" alt="Backend Technologies" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-</p>
-
----
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase" alt="Database Technologies" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
-</p>
-
----
-
-### 🤖 AI & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow" alt="Machine Learning Technologies" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge" alt="Retrieval-Augmented Generation" />
-  <img src="https://img.shields.io/badge/llama.cpp-111111?style=for-the-badge" alt="llama.cpp" />
-  <img src="https://img.shields.io/badge/Open_WebUI-212121?style=for-the-badge" alt="Open WebUI" />
-</p>
-
----
-
-
-### 🐳 DevOps & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,nginx" alt="DevOps Technologies" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman" />
-  <img src="https://img.shields.io/badge/Red_Hat_OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="Red Hat OpenShift" />
-  <img src="https://img.shields.io/badge/OpenShift_Virtualization-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="OpenShift Virtualization" />
-  <img src="https://img.shields.io/badge/Virtual_Machines-0078D4?style=for-the-badge" alt="Virtual Machines" />
-  <img src="https://img.shields.io/badge/SSH-333333?style=for-the-badge&logo=gnubash&logoColor=white" alt="SSH" />
-</p>
-
----
-
-### 🔧 Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github" alt="Development Tools" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin" />
-</p>
-
-
----
-
-### 🐳 DevOps, Deployment & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode,visualstudio,androidstudio" alt="Development Tools" />
-</p>
-
----
-
-## 🧠 Current Focus
-
-I'm currently strengthening my knowledge and experience in the intersection of **software engineering and artificial intelligence**.
-
-```yaml
-currently_exploring:
-  ai:
-    - Large Language Models
-    - Retrieval-Augmented Generation
-    - Local AI Systems
-    - Knowledge-Aware Applications
-    - AI-Powered Full-Stack Applications
-
-  software_engineering:
-    - Full-Stack Architecture
-    - REST API Design
-    - Scalable Application Development
-    - Database Design
-    - Software Architecture
-
-  deployment:
-    - Docker
-    - Linux
-    - Containerized Applications
-    - Server Management
-```
-
----
-
-## 🎓 Education
-
-### BSc (Hons) Computer Science
-
-**First Class Honours**
-
-**University of Plymouth, United Kingdom**  
-Delivered at **NSBM Green University, Sri Lanka**
-
----
-
-## 📊 GitHub Statistics
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <img
-        width="100%"
-        src="https://github-stats-extended.vercel.app/api?username=dananjaya2002&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
-        alt="Danidu Kavishan GitHub Stats"
-      />
-    </td>
-    <td width="50%" valign="top">
-      <img
-        width="100%"
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=dananjaya2002&layout=compact&theme=transparent&hide_border=true&langs_count=8"
-        alt="Most Used Languages"
-      />
-    </td>
-  </tr>
+<table>
+<tr>
+<td valign="top" width="74">
+  <a href="https://github.com/dananjaya2002/multivision-agent-orchestrator"><img src="./assets/multivision.svg" width="56" alt="MultiVision logo"></a>
+</td>
+<td valign="top">
+  <strong><a href="https://github.com/dananjaya2002/multivision-agent-orchestrator">MultiVision</a></strong> · Open-source AI agent orchestrator
+  <br>
+  <sub>Node.js · JavaScript · MCP · Herdr</sub>
+  <p>A Windows-first dashboard and CLI that lets a Codex coordinator delegate tasks to Codex and OpenCode specialists, track progress and collect verified results through <a href="https://github.com/herdrdev/herdr">Herdr</a>. Custom MCP tools, capability checks and reviewed workspace access preserve native runtime safety boundaries.</p>
+  <a href="https://www.npmjs.com/package/multivision-agent-orchestrator"><img src="https://img.shields.io/npm/v/multivision-agent-orchestrator?style=flat-square&label=npm&color=0e7490" alt="npm version"></a>
+  <a href="https://github.com/dananjaya2002/multivision-agent-orchestrator/actions/workflows/source-import-smoke.yml"><img src="https://github.com/dananjaya2002/multivision-agent-orchestrator/actions/workflows/source-import-smoke.yml/badge.svg?branch=main" alt="Windows and Ubuntu CI status"></a>
+  <a href="https://github.com/dananjaya2002/multivision-agent-orchestrator/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-64748b?style=flat-square" alt="Apache 2.0"></a>
+  <br>
+  <a href="https://multivision.sdkonline.dev/#demo">Watch demo</a> · <a href="https://multivision.sdkonline.dev/docs">Documentation</a> · <a href="https://www.npmjs.com/package/multivision-agent-orchestrator">Install</a>
+</td>
+</tr>
 </table>
 
----
+## Engineering toolkit
 
+| | |
+| :--- | :--- |
+| **Applied AI** <br> Python · PyTorch · YOLO · TensorFlow Lite · MCP · LLMs · RAG · Qdrant | <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" width="120" alt="Python, PyTorch, TensorFlow"> |
+| **Full-stack** <br> TypeScript · JavaScript · React · Node.js · FastAPI · PHP · Flutter | <img src="https://skillicons.dev/icons?i=ts,react,nodejs,fastapi,flutter" width="185" alt="TypeScript, React, Node.js, FastAPI, Flutter"> |
+| **Platform & data** <br> SQL · MySQL · SQLite · Docker · Linux · OpenShift · GitHub Actions | <img src="https://skillicons.dev/icons?i=mysql,docker,linux,git,githubactions" width="185" alt="MySQL, Docker, Linux, Git, GitHub Actions"> |
 
-## 🎯 Areas of Interest
+## Experience & education
 
-- 💻 Full-Stack Software Engineering
-- 🤖 Artificial Intelligence
-- 🧠 Large Language Models
-- 🔍 Retrieval-Augmented Generation
-- 🏠 Local & Private AI Systems
-- 🏗️ Software Architecture
-- 🌐 Web Application Development
-- 🐳 Containerized Deployment
-- 🐧 Linux Environments
-- 📱 Cross-Platform Application Development
+**Department of Agrarian Development, Sri Lanka** · Oct 2025 – Nov 2026  
+Software Engineer Intern, then Software Engineer (Contract). Worked on FarmerNet, internal mail management, a departmental video-streaming platform, and deployment automation.
 
----
+**BSc (Hons) Computer Science — First Class Honours** · 2026  
+University of Plymouth, UK · Delivered at NSBM Green University, Sri Lanka.
 
-## 📌 What I'm Working Toward
+I welcome opportunities to build dependable AI-powered and full-stack software alongside engineering teams.
 
-I am focused on developing deeper expertise in:
-
-- Designing production-ready full-stack applications
-- Integrating AI capabilities into real-world software
-- Building private and locally hosted AI solutions
-- Designing efficient Retrieval-Augmented Generation systems
-- Developing scalable backend architectures
-- Improving application deployment and infrastructure knowledge
-- Building software that solves meaningful real-world problems
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in connecting with developers, engineers, researchers, and teams working in:
-
-**Software Engineering • Full-Stack Development • Artificial Intelligence • LLMs • RAG • Emerging Technologies**
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/danidu-kavishan/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="mailto:kavishandananjaya2002@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### ⚡ Build. Learn. Improve. Repeat.
-
-**Thanks for visiting my profile! 👋**
-
-</div>
+<p align="center"><a href="https://kavishan.sdkonline.dev/">Portfolio</a> · <a href="https://www.linkedin.com/in/danidu-kavishan/">LinkedIn</a> · <a href="mailto:kavishandananjaya2002@gmail.com">Get in touch</a></p>
