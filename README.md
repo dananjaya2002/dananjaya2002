@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" alt="Danidu Kavishan — Software engineer, applied AI and developer tools" width="800">
+  <img src="./assets/profile-header.svg" alt="Danidu Kavishan — Software engineer, applied AI and full-stack development" width="800">
   <p>
     <a href="https://kavishan.sdkonline.dev/"><img src="https://img.shields.io/badge/Portfolio-0f3346?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
     <a href="https://www.linkedin.com/in/danidu-kavishan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -31,41 +31,6 @@ I’m a **First Class Honours Computer Science graduate** and software engineer 
 </td>
 </tr>
 </table>
-
-## Selected work
-
-<table>
-<tr>
-<td valign="top" width="50%">
-  <strong><a href="https://github.com/dananjaya2002/ai-stack-vm">AI Stack VM</a></strong><br>
-  <sub>LOCAL AI &amp; RAG</sub>
-  <p>Self-hosted model serving and retrieval over documents and code, with a management dashboard.</p>
-  <sub>Python · FastAPI · Qdrant · llama.cpp · Docker</sub>
-</td>
-<td valign="top" width="50%">
-  <strong><a href="https://github.com/dananjaya2002/pomscan-pomogranate-detection-application">PomeScan</a></strong><br>
-  <sub>COMPUTER VISION</sub>
-  <p>On-device pomegranate ripeness detection and disease classification with offline inference.</p>
-  <sub>YOLO · PyTorch · TensorFlow Lite · Flutter</sub>
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-  <strong><a href="https://github.com/dananjaya2002/realtime-voice-assistant">Real-time Voice Assistant</a></strong><br>
-  <sub>SPEECH &amp; AUTOMATION</sub>
-  <p>Desktop voice commands for browser and media control, using speech recognition and voice-activity detection.</p>
-  <sub>Python · Whisper · Silero VAD</sub>
-</td>
-<td valign="top" width="50%">
-  <strong><a href="https://github.com/dananjaya2002/agrow-iot-app">AGROW</a></strong><br>
-  <sub>IoT &amp; MOBILE</sub>
-  <p>Soil monitoring and fertilizer recommendations based on connected sensor readings.</p>
-  <sub>Flutter · Firebase</sub>
-</td>
-</tr>
-</table>
-
-[More case studies and demos on my portfolio →](https://kavishan.sdkonline.dev/)
 
 ## Engineering toolkit
 
